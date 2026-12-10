@@ -15,6 +15,29 @@ public class Problema03 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        String acumulador = "";
+
+        for (int i = 1; i <= 5; i++) {
+
+            for (int j = 1; j <= i; j++) {
+                acumulador = acumulador + "*";
+            }
+
+            acumulador = acumulador + "\n";
+        }
+
+        for (int i = 5; i >= 1; i--) {
+
+            for (int j = 1; j <= i; j++) {
+                acumulador = acumulador + "*";
+            }
+
+            acumulador = acumulador + "\n";
+        }
+
+        System.out.println(acumulador);
     }
-    
 }
+    
+    
+

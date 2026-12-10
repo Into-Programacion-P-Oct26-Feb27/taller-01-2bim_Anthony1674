@@ -3,7 +3,6 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
  */
 package problema02;
-import java.util.Locale;
 
 /**
  *
@@ -36,6 +35,3 @@ public class Problema02 {
         System.out.println(acumulador);
     }
 }
-    
-    
-
