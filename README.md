@@ -1,5 +1,5 @@
 # taller08-2bim
-
+Integrantes Anthony Vega, Bryan Armijos
 ### Problema01 (for)
 Genere una solución en lenguaje java que dé como salida lo siguiente.
 
